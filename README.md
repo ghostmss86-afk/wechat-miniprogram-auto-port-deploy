@@ -1,5 +1,7 @@
 # wechat-miniprogram-auto-port-deploy
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 **wechat-miniprogram-auto-port-deploy is a Codex Skill for professional WeChat Mini Program development, migration, validation, preview, upload, CloudBase integration, and review-preparation automation.** It helps teams turn React, Vue, H5, native Mini Program, Taro, or uni-app projects into a repeatable Mini Program engineering workflow with security checks and release guardrails.
 
 [![Codex Skill](https://img.shields.io/badge/Codex-Skill-111827)](SKILL.md)
